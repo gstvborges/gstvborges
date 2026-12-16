@@ -7,7 +7,6 @@ Formado em Análise e Desenvolvimento de Sistemas.
 - Java e Java Web
 - JavaScript, HTML e CSS
 - Angular
-- Banco de dados (MySQL)
 
 ## Em construção
 Estou montando aqui meus primeiros projetos de verdade, começando por uma API REST em Java.
