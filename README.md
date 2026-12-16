@@ -1,9 +1,21 @@
-### Seja bem-vindo(a)!
+# Olá, eu sou o Gustavo 👋
 
--  Cursando Economia (UFPE) e Analise e Desenvolvimento de Sistemas (Estácio)
--  Em busca de uma vaga de estágio 
--  Atualmente estudando Python, Banco de Dados (MySQL) e Java
--  Contato: gstvb.alcantara@gmail.com
+Desenvolvedor em formação, com foco em **Java** e **back-end**, evoluindo para **full stack**.
+Formado em Análise e Desenvolvimento de Sistemas.
+
+## O que estou estudando agora
+- Java e Java Web
+- JavaScript, HTML e CSS
+- Angular
+- Banco de dados (MySQL)
+
+## Em construção
+Estou montando aqui meus primeiros projetos de verdade, começando por uma API REST em Java.
+Acompanhe os repositórios fixados.
+
+## Contato
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gstvborges/)
+[![Gmail](https://img.shields.io/badge/-Email-%23333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:SEU_EMAIL_AQUI)
 
 
 
