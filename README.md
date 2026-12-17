@@ -1,4 +1,4 @@
-# Olá, eu sou o Gustavo 👋
+# Olá, eu sou o Gustavo 👋🏾
 
 Desenvolvedor em formação, com foco em **Java** e **back-end**, evoluindo para **full stack**.
 Formado em Análise e Desenvolvimento de Sistemas.
