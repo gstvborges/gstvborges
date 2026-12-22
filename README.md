@@ -1,7 +1,6 @@
 # Olá, eu sou o Gustavo 👋🏾
 
-Desenvolvedor em formação, com foco em **Java** e **back-end**, evoluindo para **full stack**.
-Formado em Análise e Desenvolvimento de Sistemas.
+Desenvolvedor com foco em **Java** e back-end, explorando tecnologias **Full Stack**. Graduado em Análise e Desenvolvimento de Sistemas.
 
 ## O que estou estudando agora
 - Java e Java Web
@@ -9,7 +8,7 @@ Formado em Análise e Desenvolvimento de Sistemas.
 - Angular
 
 ## Em construção
-Publico aqui o que vou aprendendo, em ordem:
+Compartilho aqui meus projetos de aprendizado e aplicações práticas, seguindo minha evolução como desenvolvedor:
 - Páginas web com HTML, CSS e JavaScript
 - Projetos do bootcamp de Agentes de IA (Python)
 - Em seguida, minha primeira API em Java, consumida por um front em Angular
