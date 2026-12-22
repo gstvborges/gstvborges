@@ -19,7 +19,7 @@ Compartilho aqui meus projetos de aprendizado e aplicações práticas, seguindo
 ##
 [![Gmail](https://img.shields.io/badge/-Email-%23333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gstvb.alcantara@gmail.com)
 
-
+##
 
 ## Linguagens e desenvolvimento
 
