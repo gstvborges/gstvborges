@@ -9,8 +9,10 @@ Formado em Análise e Desenvolvimento de Sistemas.
 - Angular
 
 ## Em construção
-Estou montando aqui meus primeiros projetos de verdade, começando por uma API REST em Java.
-Acompanhe os repositórios fixados.
+Publico aqui o que vou aprendendo, em ordem:
+- Páginas web com HTML, CSS e JavaScript
+- Projetos do bootcamp de Agentes de IA (Python)
+- Em seguida, minha primeira API em Java, consumida por um front em Angular
 
 ## Contato
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gstvborges/)
