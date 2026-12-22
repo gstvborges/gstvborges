@@ -17,7 +17,7 @@ Publico aqui o que vou aprendendo, em ordem:
 ### Vamos nos conectar?
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conecte--se%20comigo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gstvborges/)
 
-## E-MAIL
+## E-mail
 [![Gmail](https://img.shields.io/badge/-Email-%23333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gstvb.alcantara@gmail.com)
 
 <div style="display: inline-block"><br>
