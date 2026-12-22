@@ -26,7 +26,7 @@ Compartilho aqui meus projetos de aprendizado e aplicações práticas, seguindo
 <table>
   <tr>
     <td align="center" width="100">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg" width="40" height="40" alt="Java"/>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="40" height="40" alt="Java"/>
       <br>Java
     </td>
     <td align="center" width="100">
