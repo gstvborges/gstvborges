@@ -21,38 +21,42 @@ Publico aqui o que vou aprendendo, em ordem:
 [![Gmail](https://img.shields.io/badge/-Email-%23333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gstvb.alcantara@gmail.com)
 
 
+
 ## Linguagens e desenvolvimento
 
-<div align="left">
-  <div style="display: inline-block; text-align: center; margin: 8px;">
-    <img alt="Java" height="35" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg" />
-    <br>Java
-  </div>
-  <div style="display: inline-block; text-align: center; margin: 8px;">
-    <img alt="Python" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-    <br>Python
-  </div>
-  <div style="display: inline-block; text-align: center; margin: 8px;">
-    <img alt="HTML5" height="35" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
-    <br>HTML5
-  </div>
-  <div style="display: inline-block; text-align: center; margin: 8px;">
-    <img alt="CSS3" height="35" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
-    <br>CSS3
-  </div>
-  <div style="display: inline-block; text-align: center; margin: 8px;">
-    <img alt="JavaScript" height="35" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
-    <br>JavaScript
-  </div>
-  <div style="display: inline-block; text-align: center; margin: 8px;">
-    <img alt="Spring" height="35" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" />
-    <br>Spring
-  </div>
-  <div style="display: inline-block; text-align: center; margin: 8px;">
-    <img alt="Angular" height="35" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angularjs/angularjs-original.svg" />
-    <br>Angular
-  </div>
-</div>
+<table>
+  <tr>
+    <td align="center" width="100">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg" width="40" height="40" alt="Java"/>
+      <br>Java
+    </td>
+    <td align="center" width="100">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40" alt="Python"/>
+      <br>Python
+    </td>
+    <td align="center" width="100">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="40" height="40" alt="HTML5"/>
+      <br>HTML5
+    </td>
+    <td align="center" width="100">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="40" height="40" alt="CSS3"/>
+      <br>CSS3
+    </td>
+    <td align="center" width="100">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript"/>
+      <br>JavaScript
+    </td>
+    <td align="center" width="100">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" width="40" height="40" alt="Spring"/>
+      <br>Spring
+    </td>
+    <td align="center" width="100">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angularjs/angularjs-original.svg" width="40" height="40" alt="Angular"/>
+      <br>Angular
+    </td>
+  </tr>
+</table>
+
 
           
   
