@@ -19,6 +19,11 @@ Publico aqui o que vou aprendendo, em ordem:
 [![Gmail](https://img.shields.io/badge/-Email-%23333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gstvb.alcantara@gmail.com)
 [![Instagram](https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/gstvborgez/)
 
+### Vamos nos conectar?
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-
+Conecte--se%20comigo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([(https://www.linkedin.com/in/gstvborges/)])
+
 
 
 <div style="display: inline-block"><br>
