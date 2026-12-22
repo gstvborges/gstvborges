@@ -20,22 +20,40 @@ Publico aqui o que vou aprendendo, em ordem:
 ##
 [![Gmail](https://img.shields.io/badge/-Email-%23333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gstvb.alcantara@gmail.com)
 
+
 ## Linguagens e desenvolvimento
-<div style="display: inline-block"><br>
-  <img align="center" alt="Gstv-Java" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg" />
-  <br>Java
-  <img align="center" alt="Gstv-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <br>Python
-  <img align="center" alt="Gstv-HTML" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
-  <br>Python
-  <img align="center" alt="Gstv-CCS" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
-  <br>Python
-  <img align="center" alt="Gstv-JS" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
-  <br>Python
-  <img align="center" alt="Gstv-Spring" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" />
-  <br>Python
-  <img align="center" alt="Gstv-Angular" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angularjs/angularjs-original.svg" />
-  <br>Python
+
+<div align="left">
+  <div style="display: inline-block; text-align: center; margin: 8px;">
+    <img alt="Java" height="35" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg" />
+    <br>Java
+  </div>
+  <div style="display: inline-block; text-align: center; margin: 8px;">
+    <img alt="Python" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
+    <br>Python
+  </div>
+  <div style="display: inline-block; text-align: center; margin: 8px;">
+    <img alt="HTML5" height="35" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
+    <br>HTML5
+  </div>
+  <div style="display: inline-block; text-align: center; margin: 8px;">
+    <img alt="CSS3" height="35" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
+    <br>CSS3
+  </div>
+  <div style="display: inline-block; text-align: center; margin: 8px;">
+    <img alt="JavaScript" height="35" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
+    <br>JavaScript
+  </div>
+  <div style="display: inline-block; text-align: center; margin: 8px;">
+    <img alt="Spring" height="35" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" />
+    <br>Spring
+  </div>
+  <div style="display: inline-block; text-align: center; margin: 8px;">
+    <img alt="Angular" height="35" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angularjs/angularjs-original.svg" />
+    <br>Angular
+  </div>
+</div>
+
           
   
   ## Banco de dados e ferramentas
