@@ -14,14 +14,11 @@ Publico aqui o que vou aprendendo, em ordem:
 - Projetos do bootcamp de Agentes de IA (Python)
 - Em seguida, minha primeira API em Java, consumida por um front em Angular
 
-## Contato
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gstvborges/)
-[![Gmail](https://img.shields.io/badge/-Email-%23333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gstvb.alcantara@gmail.com)
-[![Instagram](https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/gstvborgez/)
-
 ### Vamos nos conectar?
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conecte--se%20comigo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gstvborges/)
 
+## E-MAIL
+[![Gmail](https://img.shields.io/badge/-Email-%23333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gstvb.alcantara@gmail.com)
 
 <div style="display: inline-block"><br>
   <img align="center" alt="Gstv-Java" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg" />
