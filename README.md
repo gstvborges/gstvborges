@@ -39,12 +39,9 @@ Publico aqui o que vou aprendendo, em ordem:
   
   ## Inteligência artificial e produtividade
   <img align="center" alt="Gstv-Claude" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/claude/claude-original.svg" />
-  
-
-  
+  <img align="center" alt="Gstv-Codex" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/codex/codex-original.svg" />
           
           
-  
           
           
           
