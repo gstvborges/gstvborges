@@ -20,8 +20,6 @@ Publico aqui o que vou aprendendo, em ordem:
 [![Instagram](https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/gstvborgez/)
 
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=gstvborges&show_icons=true&theme=dark)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=gstvborges&hide_progress=true&theme=dark)
 
 <div style="display: inline-block"><br>
   <img align="center" alt="Gstv-Java" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" />
